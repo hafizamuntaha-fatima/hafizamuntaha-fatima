@@ -1,7 +1,7 @@
 ### Hi, I'm Hafiza Muntaha Fatima 👋
 
 🧬 **Biochemistry graduate** (CGPA 3.87/4.00, IELTS 8.0) working at the intersection of
-**phytochemistry, natural-product antimicrobials, and computational biology**.
+**phytochemistry, natural-product based antimicrobials, and computational biology**.
 
 🔬 **Research:** plant-derived **flavonoids** (green tea EGCG) and **thymoquinone**
 (*Nigella sativa*) as a plant-based **anti-virulence** strategy against *Streptococcus
